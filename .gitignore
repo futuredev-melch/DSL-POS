@@ -1,0 +1,32 @@
+
+# Java compiled files
+*.class
+
+# Java build folders
+/bin/
+/build/
+/out/
+/target/
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment and configuration files
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# XAMPP / MySQL database files
+*.sql~
